@@ -1,1 +1,0 @@
-Can any one suggest me about the pyramid packages installers in pip
